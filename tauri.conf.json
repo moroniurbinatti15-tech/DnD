@@ -1,0 +1,16 @@
+{
+  "productName": "Atlas DnD",
+  "version": "0.0.1",
+  "identifier": "com.atlasdnd.app",
+  "build": { "beforeDevCommand": "npm run dev", "devUrl": "http://localhost:1420", "beforeBuildCommand": "npm run build", "frontendDist": "../dist" },
+  "app": {
+    "windows": [{ "title": "Atlas D&D", "width": 1280, "height": 800, "dragDropEnabled": false }],
+    "security": { "csp": "default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; connect-src 'self' ipc: http://ipc.localhost" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "windows": { "webviewInstallMode": { "type": "offlineInstaller" } }
+  }
+}

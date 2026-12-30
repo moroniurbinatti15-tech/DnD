@@ -1,0 +1,10 @@
+html,body,#root{height:100%;margin:0}
+#root{display:flex;flex-direction:column;background:#17202a;color:#e8dfc4;font:14px "Segoe UI",sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 14px;border-bottom:2px solid #9c7a3c}
+h1{font:600 18px "Palatino Linotype",Palatino,serif;margin:0 12px 0 0}
+button,.boton{font:inherit;color:inherit;background:#243342;border:1px solid #9c7a3c;border-radius:3px;padding:6px 12px;cursor:pointer}
+button:disabled,.apagado{opacity:.45;cursor:default}
+.boton input{position:absolute;opacity:0;width:1px;height:1px}
+button:focus-visible,.boton:focus-within{outline:2px solid #e8dfc4}
+output{margin-left:auto;font-variant-numeric:tabular-nums}
+main{flex:1;min-height:0;overflow:hidden}
